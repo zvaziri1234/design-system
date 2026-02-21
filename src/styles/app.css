@@ -1,0 +1,25 @@
+.app {
+  padding: var(--space-8);
+  display: grid;
+  gap: var(--space-6);
+}
+
+.app-title {
+  margin: 0;
+}
+
+.button-group {
+  display: flex;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+.badge-group {
+  display: flex;
+  gap: var(--space-3);
+}
