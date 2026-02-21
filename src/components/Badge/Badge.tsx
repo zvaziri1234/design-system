@@ -5,7 +5,7 @@ export default function Badge({
   variant = "success",
 }: {
   label?: string;
-  variant?: "success" | "danger";
+  variant?: "success" | "warning" | "error";
 }) {
   return <span className={`badge badge-${variant}`}>{label}</span>;
 }
